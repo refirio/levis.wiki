@@ -31,6 +31,8 @@ The MIT License
 
 ## 目次
 
+以下、書きかけなので http://refirio.org/levis/docs/ を参照してください。
+
 * [[インストール]]
 * [[チュートリアル]]
 * [[リファレンス]]
